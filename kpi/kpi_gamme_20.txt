@@ -1,0 +1,13 @@
+KPI pour la gamme : Gamme test2.xlsm
+
+Nombre total de blocs : 10
+
+Répartition des résultats :
+  OK : 0 (0.00%)
+  NOK : 3 (30.00%)
+  NOK mineur : 2 (20.00%)
+  A_coter : 5 (50.00%)
+  Non_coté : 0 (0.00%)
+
+Date de début validation : 2025-06-16 09:57:21
+Date de fin validation : 2025-06-16 09:57:21

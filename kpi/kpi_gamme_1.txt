@@ -1,0 +1,13 @@
+KPI pour la gamme : Test_rating_TES-00000123_02052025_u679933.xlsm
+
+Nombre total de blocs : 2
+
+Répartition des résultats :
+  OK : 1 (50.00%)
+  NOK : 1 (50.00%)
+  NOK mineur : 0 (0.00%)
+  A_coter : 0 (0.00%)
+  Non_coté : 0 (0.00%)
+
+Date de début validation : 2025-06-15 16:30:57
+Date de fin validation : 2025-06-15 16:30:57
